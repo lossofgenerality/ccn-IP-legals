@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCN Intellectual Property and Legal Register</title>
+<meta name="description" content="Computational Classnotes: the agreements, licences, intellectual property and legal positions of CCN's work and applications. Not legal advice.">
+<style>
+:root { --ink:#14152b; --muted:#555a7a; --line:#d9dcef; --accent:#fa8f2b; --nav:#1b1d3a; --navink:#e9e9ff; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font: 16px/1.55 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: #fff; }
+#wrap { display: flex; min-height: 100vh; }
+nav { width: 290px; flex: none; background: var(--nav); color: var(--navink); padding: 18px 16px; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+nav h1 { font-size: 18px; margin: 0 0 2px; }
+nav .sub { font-size: 12.5px; opacity: .8; margin: 0 0 14px; }
+nav a { color: var(--navink); text-decoration: none; display: block; padding: 3px 6px; border-radius: 6px; font-size: 14px; }
+nav a:hover { background: #2e3160; }
+nav a.top { font-weight: 650; margin-top: 10px; color: var(--accent); }
+nav a.h2 { padding-left: 14px; font-size: 13px; opacity: .92; }
+main { flex: 1; min-width: 0; padding: 26px 40px 60px; max-width: 980px; }
+section.page { border-bottom: 3px solid var(--line); padding-bottom: 30px; margin-bottom: 30px; }
+h1 { font-size: 26px; } h2 { font-size: 20px; margin-top: 30px; border-bottom: 1px solid var(--line); padding-bottom: 4px; } h3 { font-size: 17px; }
+blockquote { border-left: 4px solid var(--accent); margin: 10px 0; padding: 4px 14px; background: #fff7ef; }
+code { font-size: 13.5px; background: #f1f2f8; padding: 1px 4px; border-radius: 4px; }
+a { color: #2b56c4; }
+table { border-collapse: collapse; } td, th { border: 1px solid var(--line); padding: 4px 8px; }
+.notice { background: #fff7ef; border: 1px solid #f3c99b; border-radius: 10px; padding: 10px 14px; font-size: 14px; }
+footer { color: var(--muted); font-size: 13px; }
+@media (max-width: 820px) { #wrap { display: block; } nav { position: static; width: auto; height: auto; } main { padding: 18px; } }
+@media print { nav { display: none; } main { max-width: none; padding: 0; } section.page { break-after: page; border: 0; } }
+</style>
+</head>
+<body>
+<div id="wrap">
+<nav aria-label="Contents">
+<h1>CCN IP and Legal</h1>
+<p class="sub">Computational Classnotes · not legal advice</p>
+<a class="top" href="#register">The register</a>
+<a class="h2" href="#register-how-this-register-works">1. How this register works</a>
+<a class="h2" href="#register-ccns-own-licence">2. CCN’s own licence</a>
+<a class="h2" href="#register-copyright-in-work-made-with-ai-assistance">3. Copyright in work made with AI assistance</a>
+<a class="h2" href="#register-vendors-agreements-and-licences">4. Vendors’ agreements and licences</a>
+<a class="h2" href="#register-applications-and-their-legal-position">5. Applications and their legal position</a>
+<a class="h2" href="#register-personal-data-gdpr-and-the-irish-data-protection-act-2018">6. Personal data (GDPR and the Irish Data Protection Act 2018)</a>
+<a class="h2" href="#register-trademarks-and-names">7. Trademarks and names</a>
+<a class="h2" href="#register-discussions">8. Discussions</a>
+<a class="h2" href="#register-open-questions-for-the-owner-and-the-solicitor">9. Open questions (for the owner and the solicitor)</a>
+<a class="h2" href="#register-sources">10. Sources</a>
+<a class="top" href="#disc-2026-11-29-ccn-vtube">Discussions, 2026-11-29</a>
+<a class="h2" href="#disc-2026-11-29-ccn-vtube-part-1.-live2d-licensing">Part 1. Live2D licensing</a>
+<a class="h2" href="#disc-2026-11-29-ccn-vtube-part-2.-copyright-in-ai-assisted-code">Part 2. Copyright in AI-assisted code</a>
+<a class="h2" href="#disc-2026-11-29-ccn-vtube-part-3.-the-vroid-hubs-and-model-licences">Part 3. The VRoid hubs and model licences</a>
+<a class="h2" href="#disc-2026-11-29-ccn-vtube-part-4.-creative-commons-licences-and-software">Part 4. Creative Commons licences and software</a>
+<a class="h2" href="#disc-2026-11-29-ccn-vtube-part-5.-this-register">Part 5. This register</a>
+<a class="top" href="#context">Context for other projects</a>
+<a class="h2" href="#context-who-and-what">1. Who and what</a>
+<a class="h2" href="#context-where-things-stand-29-november-2026-1605">2. Where things stand (29 November 2026, 16:05)</a>
+<a class="h2" href="#context-how-to-continue">3. How to continue</a>
+<a class="top" href="#about">About this repository</a>
+</nav>
+<main>
+<p class="notice"><b>Not legal advice.</b> For CCN's own use and for a solicitor to check. Where a vendor's terms are summarised, the vendor's current published text governs.</p>
+<section class="page" id="register">
+<h1 id="register-ccn-intellectual-property-and-legal-register">CCN Intellectual Property and Legal Register</h1>
+<p><em>Computational Classnotes · Opened 29 November 2026, 16:00 · By Dara O Shayda and Hikari Noor Hoshino (星野ヌール) · AI System Programming Laboratory</em></p>
+<blockquote>
+<p><strong>Not legal advice.</strong> This register gathers, in one place, the agreements CCN works under, the licences of what CCN uses and publishes, the legal questions raised in our work, and what was found and decided. Everything here is for CCN’s own use and for a solicitor to check; draft wording is not final until a solicitor has read it. Where a vendor’s terms are quoted or summarised, the vendor’s current published text governs.</p>
+</blockquote>
+<h2 id="register-how-this-register-works">1. How this register works</h2>
+<ol type="1">
+<li><p><strong>Scope:</strong> every legal matter in CCN’s work: vendors’ agreements, licences (ours and others’), intellectual property, personal data, and each application’s own legal position.</p></li>
+<li><p><strong>Relation to the rule book:</strong> CCN’s rules and laws (EU and Irish law, vendors’ rules, project rules) are kept in <code>Production Notes/RulesAndLaws.md</code> in the private repository <code>lossofgenerality/packing-station</code>, summarised in GitHub ccn-hoshino-and-colleagues <code>common/rules-and-laws.md</code>. This register does not replace them; it records the agreements, licences and discussions behind them. Whether the two should be merged is an open question (section 9).</p></li>
+<li><p><strong>Entries:</strong> each agreement or licence has its own entry: what it is, what it allows, what it asks of CCN, where CCN relies on it, and the source. Each discussion is dated and kept in <code>discussions/</code>.</p></li>
+<li><p><strong>Changes:</strong> pushed to GitHub ccn-IP-legals only with the owner’s permission (owner, 29 November 2026, 15:54).</p></li>
+</ol>
+<h2 id="register-ccns-own-licence">2. CCN’s own licence</h2>
+<ol start="5" type="1">
+<li><p><strong>What CCN uses:</strong> every CCN work carries “© Computational Classnotes · CC BY-NC-SA 4.0”: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. Others may share and adapt the work, with credit, not for commercial purposes, and under the same licence.</p></li>
+<li><p><strong>A matter to decide: CC licences and software.</strong> Creative Commons itself advises against applying its licences to software: <em>“CC urges creators not to apply CC licenses to software”</em>, recommending instead licences written for software (those of the Free Software Foundation, or those listed as open source by the Open Source Initiative). Most of CCN’s repositories are software. Points for the owner and a solicitor:</p>
+<p>6.1. CC BY-NC-SA does not speak to things software licences cover, such as patents, source-code availability and the separation of code from documentation.</p>
+<p>6.2. If CCN wants to keep <strong>non-commercial</strong> terms for code, no OSI-approved open-source licence allows that, since open source forbids restricting fields of use; a source-available non-commercial software licence would be the nearest equivalent.</p>
+<p>6.3. If CCN prefers an <strong>open-source</strong> licence for code, the choice is between permissive (MIT, Apache 2.0) and copyleft (GPL, AGPL; CCN TV is already under the AGPL v3 through PeerTube, section 4.6).</p>
+<p>6.4. A common arrangement is two licences: one for software, and CC BY-NC-SA for documents, images, characters and other content.</p>
+<p>6.5. <strong>Nothing has been changed:</strong> every repository keeps its present line until the owner decides.</p></li>
+<li><p><strong>Third-party material inside CCN works</strong> keeps its own licence. It must be listed (as in GitHub ccn-vtube <code>NOTICE.md</code>), with its notices kept.</p></li>
+</ol>
+<h2 id="register-copyright-in-work-made-with-ai-assistance">3. Copyright in work made with AI assistance</h2>
+<ol start="8" type="1">
+<li><p><strong>The question</strong> (owner, 29 November 2026, 15:46): is the source code made in our work wholly the property of Computational Classnotes, and does Anthropic own or limit any of it? Discussion: <code>discussions/2026-11-29-ccn-vtube.md</code>, part 2.</p></li>
+<li><p><strong>What Anthropic’s terms say</strong> (Consumer Terms, effective 8 October 2025, section 4):</p>
+<p>9.1. <em>“Subject to your compliance with our Terms, we assign to you all of our right, title, and interest—if any—in Outputs.”</em> Inputs remain the user’s.</p>
+<p>9.2. The Commercial Terms (business plans and the API) likewise state that the customer owns its Outputs and that Anthropic assigns to the customer its right, title and interest, if any, in them.</p>
+<p>9.3. <strong>Conditions:</strong> compliance with the Terms, which among other things forbid using the services to develop competing products or services, or to train AI models.</p>
+<p>9.4. <strong>Training:</strong> on consumer plans, Anthropic may use materials, Outputs included, to train its models unless the user opts out in the account settings.</p></li>
+<li><p><strong>What the law says about authorship:</strong></p>
+<p>10.1. <strong>United States:</strong> the Copyright Office’s report <em>Copyright and Artificial Intelligence, Part 2: Copyrightability</em> (29 January 2025) holds that copyright does not extend to purely AI-generated material, or material without sufficient human control over its expressive elements; but using AI to assist creation, or including AI-generated material in a larger human work, does not bar copyright in the human contribution.</p>
+<p>10.2. <strong>European Union and Ireland:</strong> a work is protected if it is original “in the sense that it is the author’s own intellectual creation” (CJEU, <em>Infopaq</em>, 2009, and later judgments), which commentators read as requiring a human author’s free and creative choices; how far AI-assisted output qualifies is unsettled, and is decided case by case. Irish law also contains a provision on computer-generated works (Copyright and Related Rights Act 2000), whose reach for AI is unsettled: a question for the solicitor.</p></li>
+<li><p><strong>What follows for CCN:</strong></p>
+<p>11.1. Anthropic claims no ownership of what is made for CCN; what rights exist in it are assigned to the user (on CCN’s account) under the Terms.</p>
+<p>11.2. The strength of CCN’s copyright depends on human authorship: the owner’s design briefs, choices, testing and decisions, and every edit by CCN’s people, strengthen it; code generated with little human shaping may have thin or no protection (no one else would own it, but others might copy it).</p>
+<p>11.3. <strong>Kept for that reason:</strong> the records of creative direction (<code>data_agents_conversations</code> in GitHub ccn-hoshino-and-colleagues and in each project’s records), the briefs, and the owner’s decisions on each release.</p>
+<p>11.4. <strong>Which account:</strong> the Terms apply to the account holder. If Computational Classnotes is to hold the rights directly, the work should be done under an account held by or for the company (or assigned to it in writing); for the solicitor.</p></li>
+</ol>
+<h2 id="register-vendors-agreements-and-licences">4. Vendors’ agreements and licences</h2>
+<h3 id="register-anthropic-claude">4.1. Anthropic (Claude)</h3>
+<ol start="12" type="1">
+<li><strong>Agreement:</strong> Consumer Terms of Service (or the Commercial Terms for business accounts and the API), with the Usage Policy. <strong>CCN relies on it for:</strong> all work done with Claude. <strong>Asks of CCN:</strong> compliance with the Terms and the Usage Policy; no competing products or model training from Outputs; checking Outputs before relying on them. <strong>Ownership:</strong> section 3. <strong>Branding:</strong> some CCN projects avoid naming the AI vendor on their pages (for example CDN Healthcare, owner, 27 November 2026).</li>
+</ol>
+<h3 id="register-github-repositories-and-github-pages">4.2. GitHub (repositories and GitHub Pages)</h3>
+<ol start="13" type="1">
+<li><p><strong>Agreement:</strong> GitHub Terms of Service; GitHub Pages limits. <strong>CCN relies on it for:</strong> every repository, and the published sites (for example https://lossofgenerality.github.io/ccn-vtube/).</p></li>
+<li><p><strong>GitHub Pages limits that matter:</strong> Pages may not be used as free hosting for an online business, an e-commerce site, or a site <em>primarily directed at facilitating commercial transactions or providing commercial software as a service (SaaS)</em>, nor for sensitive transactions such as passwords or card numbers. Published sites may be no larger than 1 GB, with a soft bandwidth limit of 100 GB a month. CCN’s sites are non-commercial today; <strong>if any CCN application becomes paid or commercial, its hosting must move off GitHub Pages.</strong></p></li>
+</ol>
+<h3 id="register-google-mediapipe">4.3. Google (MediaPipe)</h3>
+<ol start="15" type="1">
+<li><strong>Licence:</strong> MediaPipe (the library, <code>@mediapipe/tasks-vision</code>) under the Apache License 2.0; the face-landmarker model is published by Google with an Apache 2.0 licence named in its model card. <strong>CCN relies on it for:</strong> face tracking in CCN VTube. <strong>Asks of CCN:</strong> keep the licence and notices (GitHub ccn-vtube <code>NOTICE.md</code>). <strong>Data:</strong> the model runs on the user’s device; no image is sent to Google; the model file itself is fetched from Google’s storage once.</li>
+</ol>
+<h3 id="register-live2d-cubism-sdk-not-used">4.4. Live2D (Cubism SDK): not used</h3>
+<ol start="16" type="1">
+<li><p><strong>Licence:</strong> the Cubism SDK is free to try and develop with; releasing content made with it needs Live2D’s <em>SDK Release License (Publication License Agreement)</em>; individuals and small businesses (annual sales under ¥10 million) are exempt, <strong>except for Expandable Applications</strong>.</p></li>
+<li><p><strong>Expandable Applications:</strong> works with significant expandability, such as avatar systems into which users load their own models, need Live2D’s review and a special Publication License Agreement <strong>before release, for every publisher, whatever its size</strong>. A VTubing app that loads users’ Live2D models is one.</p></li>
+<li><p><strong>Decision</strong> (owner, 29 November 2026, 15:45): no Live2D for now; CCN improves its own 2D rig; Live2D later, either by applying for the Expandable Application licence, or for CCN’s own characters only (no users’ models), which would likely fall under the small-business exemption: to be confirmed with Live2D. Discussion: <code>discussions/2026-11-29-ccn-vtube.md</code>, part 1.</p></li>
+</ol>
+<h3 id="register-pixiv-vroid-studio-vroid-hub-booth">4.5. pixiv (VRoid Studio, VRoid Hub, Booth)</h3>
+<ol start="19" type="1">
+<li><p><strong>VRoid Studio:</strong> pixiv’s guidelines allow models exported from VRoid Studio to be used for live streaming and for-profit appearances, sold, and edited in other software, as long as no special clause in a preset item’s licence says otherwise. Models made by CCN in VRoid Studio are therefore usable by CCN, including on streams.</p></li>
+<li><p><strong>Models made by others</strong> (VRoid Hub, Booth): each model carries its own conditions of use, set by its author (for VRM, in the model itself: avatar use, violent, sexual and political uses, corporate and individual commercial use, redistribution). <strong>For CCN:</strong> check each model’s conditions before using it on a stream; <strong>publishing a model at a web address</strong> (CCN VTube’s <code>?vrm=</code>) is redistribution, allowed only when the model’s conditions allow it.</p></li>
+<li><p><strong>VRoid Hub API</strong> (not used): signing in to VRoid Hub from inside an app needs a developer registration (client ID and secret) and OAuth 2.0; listed in CCN VTube’s TODO, needing the owner’s registration and a small server.</p></li>
+</ol>
+<h3 id="register-open-source-components-in-ccn-applications">4.6. Open-source components in CCN applications</h3>
+<ol start="22" type="1">
+<li><p><strong>three.js</strong> (MIT), <strong><span class="citation" data-cites="pixiv/three-vrm">@pixiv/three-vrm</span></strong> (MIT), <strong>MediaPipe</strong> (Apache 2.0): CCN VTube; notices kept in <code>NOTICE.md</code> and <code>vendor/</code>.</p></li>
+<li><p><strong>PeerTube</strong> (Framasoft, GNU AGPL v3): CCN TV. Anyone who runs a modified PeerTube over a network must offer its source; CCN’s own files in <code>ccn/</code> carry CCN’s line.</p></li>
+<li><p><strong>Other mirrors</strong> (CCN Chain Lab): kept under their upstream licences (Apache 2.0, BSD-3-Clause), unchanged; a mirror is frozen at the last open version if upstream moves to a closed licence (GitHub ccn-hoshino-and-colleagues <code>projects/ccn-chain-lab.md</code>).</p></li>
+</ol>
+<h3 id="register-wolfram-the-ccn-cloud">4.7. Wolfram (the CCN Cloud)</h3>
+<ol start="25" type="1">
+<li>Covered by CCN’s rule book (<code>packing-station</code>, Rules and laws) and GitHub ccn-hoshino-and-colleagues <code>common/cloud-accounts.md</code>; to be brought into this register when those agreements are gathered (section 9).</li>
+</ol>
+<h2 id="register-applications-and-their-legal-position">5. Applications and their legal position</h2>
+<h3 id="register-ccn-vtube-ccnv-github-ccn-vtube">5.1. CCN VTube (CCNV), GitHub ccn-vtube</h3>
+<ol start="26" type="1">
+<li><p><strong>What it is:</strong> a 2D and 3D avatar driven by the webcam and microphone, for streaming through OBS. https://lossofgenerality.github.io/ccn-vtube/</p></li>
+<li><p><strong>Licences:</strong> CCN’s code and documents under CC BY-NC-SA 4.0 (but see section 2, item 6); third-party code under MIT and Apache 2.0 (<code>NOTICE.md</code>). The CCNV mark is CCN’s own (GitHub ccn-hoshino-and-colleagues <code>common/brand/ccnv/</code>).</p></li>
+<li><p><strong>Personal data:</strong> the camera image, the voice and the user’s models never leave the device; settings and models are kept in the browser’s own storage on that device; the only download is Google’s face model. No accounts, no analytics. <strong>Diagnostics</strong> (CCNV 1.0a8): <strong>Record tracking data</strong> saves numbers only (head angles, expression scores, eye openings), never images, to the user’s own downloads; sent to CCN only if the user chooses. A face’s tracking numbers could still be personal data in some readings: they should be treated as such when received, kept only as long as needed, and deleted after use.</p></li>
+<li><p><strong>Avatars:</strong> the built-in avatars are CCN’s own; users’ models are their own responsibility under their models’ conditions (section 4.5); the app reminds users to check those conditions.</p></li>
+<li><p><strong>Live2D:</strong> not used (section 4.4). <strong>VRoid Hub:</strong> plain links only (section 4.5).</p></li>
+<li><p><strong>Hosting:</strong> GitHub Pages (section 4.2): fine while non-commercial.</p></li>
+</ol>
+<h3 id="register-other-ccn-applications">5.2. Other CCN applications</h3>
+<ol start="32" type="1">
+<li>To be added one by one, each with the same headings (what it is, licences, personal data, third-party content, hosting). Known so far from CCN’s contexts: <strong>CCN TV</strong> (PeerTube, AGPL v3, section 4.6); <strong>Pyon</strong> and the free-form language (young people programming in the cloud: a regulatory document exists, GitHub ccn-pyon <code>docs/regulatory.md</code>); <strong>CDN Healthcare</strong> (no reference to the AI vendor, by the owner’s rule); <strong>CCN Chain Lab</strong> (mirrors under their upstream licences).</li>
+</ol>
+<h2 id="register-personal-data-gdpr-and-the-irish-data-protection-act-2018">6. Personal data (GDPR and the Irish Data Protection Act 2018)</h2>
+<ol start="33" type="1">
+<li>Covered in full by CCN’s rule book. For this register: CCN is a company, so the household exemption never applies; people in media and names in documents are personal data; new outside services get their own entry before use (GitHub ccn-hoshino-and-colleagues <code>common/rules-and-laws.md</code>).</li>
+</ol>
+<h2 id="register-trademarks-and-names">7. Trademarks and names</h2>
+<ol start="34" type="1">
+<li>Other companies’ product names (VRoid, VRoid Hub, Booth, Live2D, OBS, MediaPipe, three.js) are used only to describe compatibility or links, never as CCN’s own marks or in CCN’s logos.</li>
+</ol>
+<h2 id="register-discussions">8. Discussions</h2>
+<ol start="35" type="1">
+<li><strong>29 November 2026, CCN VTube session</strong> (<code>discussions/2026-11-29-ccn-vtube.md</code>): part 1, Live2D licensing (15:42–15:45); part 2, copyright in AI-assisted code (15:46); part 3, the VRoid hubs and model licences (02:33, 15:44); part 4, CC licences and software (found while opening this register, 16:00).</li>
+</ol>
+<h2 id="register-open-questions-for-the-owner-and-the-solicitor">9. Open questions (for the owner and the solicitor)</h2>
+<ol start="36" type="1">
+<li><p><strong>Licence for code:</strong> keep CC BY-NC-SA, or adopt a software licence for code (non-commercial source-available, or open source) with CC BY-NC-SA for content (section 2).</p></li>
+<li><p><strong>Which account holds the rights:</strong> are the Anthropic, GitHub and other accounts held by Computational Classnotes, or by a person who must assign to the company (section 3, item 11.4)?</p></li>
+<li><p><strong>Irish law on computer-generated works,</strong> and its bearing on AI-assisted code (section 3, item 10.2).</p></li>
+<li><p><strong>Live2D:</strong> apply for the Expandable Application licence, or use Live2D for CCN’s own characters only; confirm the exemption with Live2D (section 4.4).</p></li>
+<li><p><strong>Tracking data sent by users</strong> (CCN VTube diagnostics): how it is received, kept and deleted (section 5.1, item 28).</p></li>
+<li><p><strong>Merging registers:</strong> whether the rule book in <code>packing-station</code> and this register should become one, or link to each other as now (section 1, item 2).</p></li>
+<li><p><strong>Commercial future:</strong> if any CCN application becomes paid, its hosting (GitHub Pages) and its licences (non-commercial) must change first.</p></li>
+</ol>
+<h2 id="register-sources">10. Sources</h2>
+<ol start="43" type="1">
+<li><p>Anthropic, Consumer Terms of Service (effective 8 October 2025): https://www.anthropic.com/legal/consumer-terms</p></li>
+<li><p>Anthropic, Commercial Terms of Service: https://www.anthropic.com/legal/commercial-terms</p></li>
+<li><p>US Copyright Office, <em>Copyright and Artificial Intelligence, Part 2: Copyrightability</em> (29 January 2025): https://www.copyright.gov/newsnet/2025/1060.html</p></li>
+<li><p>P. B. Hugenholtz and J. P. Quintais, “Copyright and Artificial Creation: Does EU Copyright Law Protect AI-Assisted Output?”, IIC (2021): https://link.springer.com/article/10.1007/s40319-021-01115-0</p></li>
+<li><p>Creative Commons, on CC licences and software: https://creativecommons.org/faq/ (and the CC0 FAQ, https://wiki.creativecommons.org/CC0_FAQ)</p></li>
+<li><p>GitHub, GitHub Pages limits: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits</p></li>
+<li><p>Live2D, SDK Release License: https://www.live2d.com/en/sdk/license/ ; Expandable Applications: https://www.live2d.com/en/?p=607 ; Help, publication: https://help.live2d.com/en/?p=2558</p></li>
+<li><p>pixiv, VRoid Studio Guidelines: https://vroid.com/en/studio/guidelines ; VRM conditions of use: https://developer.vroid.com/en/guidelines/conditions_of_use.html ; VRoid Hub API: https://developer.vroid.com/en/api</p></li>
+<li><p>Google, MediaPipe Face Landmarker: https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker</p></li>
+</ol>
+<hr />
+<p>© Computational Classnotes · CC BY-NC-SA 4.0</p>
+
+</section>
+<section class="page" id="disc-2026-11-29-ccn-vtube">
+<h1 id="disc-2026-11-29-ccn-vtube-discussions-of-29-november-2026-ccn-vtube-session">Discussions of 29 November 2026: CCN VTube session</h1>
+<p><em>Kept for the CCN Intellectual Property and Legal Register (<code>register/ccn-legal-register.md</code>). The owner’s words are quoted as written; Hikari’s answers are summarised. Times are Europe/Dublin. The full record of the session is in GitHub ccn-hoshino-and-colleagues, <code>records/ccn-vtube/data_agents_conversations.md</code>. Not legal advice.</em></p>
+<h2 id="disc-2026-11-29-ccn-vtube-part-1.-live2d-licensing">Part 1. Live2D licensing</h2>
+<ol type="1">
+<li><p><strong>The owner</strong> (15:42):</p>
+<blockquote>
+<p>I need more info on Live2D prior to my decision</p>
+</blockquote></li>
+<li><p><strong>Hikari</strong> (15:44), summarised:</p>
+<p>2.1. Live2D is the format most 2D VTubers use: a layered drawing rigged in Live2D Cubism Editor, shown in an app through the Cubism SDK.</p>
+<p>2.2. The SDK is free to try and develop with; releasing an app that uses it needs Live2D’s Publication License Agreement, from which individuals and small businesses (annual sales under ¥10 million) are exempt, <strong>except for Expandable Applications</strong>.</p>
+<p>2.3. A VTubing app into which users load their own Live2D models is an Expandable Application (Live2D’s help names avatar systems): it needs Live2D’s review and a special contract before release, for every publisher, whatever its size. The runtime (Cubism Core) is proprietary.</p>
+<p>2.4. Choices: apply to Live2D; Live2D for CCN’s own characters only (likely exempt, to be confirmed with Live2D); no Live2D, improving CCN’s own 2D rig; or Inochi2D, an open-source alternative whose web support was to be checked.</p></li>
+<li><p><strong>The owner</strong> (15:45):</p>
+<blockquote>
+<ol start="4" type="1">
+<li>My suggestion: 3.3 now (our own rig), and 3.1 or 3.2 later and I like to mix that effort with Blender 5 if you like to play Blender</li>
+</ol>
+</blockquote></li>
+<li><p><strong>Decision:</strong> CCN’s own 2D rig now; Live2D later (apply, or CCN’s own characters only); CCN characters to be modelled in Blender 5, exported as VRM, and rendered in layers for the 2D rig.</p></li>
+</ol>
+<h2 id="disc-2026-11-29-ccn-vtube-part-2.-copyright-in-ai-assisted-code">Part 2. Copyright in AI-assisted code</h2>
+<ol start="5" type="1">
+<li><p><strong>The owner</strong> (15:46):</p>
+<blockquote>
+<p>BTW the source code generated through your work, we assume the copyrights in full is a property of our corporation called Computational Classnots, is that correct? Any limitations or ownserhip by Anthropic ?</p>
+</blockquote></li>
+<li><p><strong>Hikari</strong> (15:48), summarised:</p>
+<p>6.1. Anthropic claims no ownership: under the Consumer Terms (8 October 2025, section 4) it assigns to the user all its right, title and interest, if any, in Outputs, subject to compliance with the Terms; the Commercial Terms give Outputs to the customer.</p>
+<p>6.2. Limits: the condition of compliance (no competing products, no model training from Outputs); the “if any”, since copyright needs human authorship (US Copyright Office, 2025; the EU’s “author’s own intellectual creation”), so the owner’s creative direction and CCN’s own edits strengthen the claim, and purely generated parts may have thin protection; the training setting on consumer plans; third-party code keeps its own licences.</p>
+<p>6.3. Advice: keep the © line, keep the records of creative direction, and consult an Irish IP solicitor for anything valuable.</p></li>
+</ol>
+<h2 id="disc-2026-11-29-ccn-vtube-part-3.-the-vroid-hubs-and-model-licences">Part 3. The VRoid hubs and model licences</h2>
+<ol start="7" type="1">
+<li><p><strong>The owner</strong> (02:33):</p>
+<blockquote>
+<p>The app has no support for the link into the popular hubs for vroid</p>
+</blockquote></li>
+<li><p><strong>Outcome:</strong> CCN VTube links to VRoid Hub, Booth and VRoid Studio (CCNV 1.0a4), with a reminder to check each model’s conditions before streaming with it; signing in to VRoid Hub through its API needs the owner’s developer registration and a small server (in CCN VTube’s TODO).</p></li>
+<li><p><strong>Found while opening this register</strong> (16:00): VRoid Studio’s guidelines allow exported models to be used on streams, sold and edited; models by others carry their own conditions; publishing a model at a web address (CCN VTube’s <code>?vrm=</code>) is redistribution, allowed only when its conditions allow.</p></li>
+</ol>
+<h2 id="disc-2026-11-29-ccn-vtube-part-4.-creative-commons-licences-and-software">Part 4. Creative Commons licences and software</h2>
+<ol start="10" type="1">
+<li><strong>Found while opening this register</strong> (16:00): Creative Commons advises against applying its licences to software, recommending software licences instead. CCN’s software repositories carry CC BY-NC-SA 4.0. Placed before the owner as an open decision (register, section 2 and section 9, item 36); nothing changed.</li>
+</ol>
+<h2 id="disc-2026-11-29-ccn-vtube-part-5.-this-register">Part 5. This register</h2>
+<ol start="11" type="1">
+<li><strong>The owner</strong> (15:54):</li>
+</ol>
+<blockquote>
+<p>Dear Hikari access https://github.com/lossofgenerality/ccn-IP-legals this is your repo for all the involved legal issues for all our work with all vendors. You have full right to read and modify push with my permission only. I like to create a .pdf and .md and a standalone .html organize these legal agreements and our disccussions, in that site also we like our applications and their lagalies. thank you and give me a constext file to move this particular discussion to anohter project</p>
+</blockquote>
+<ol start="12" type="1">
+<li><strong>Done:</strong> this register in Markdown and PDF, a standalone HTML page of the whole (<code>index.html</code>), this record of discussions, and <code>CONTEXT.md</code> for continuing in another project. Pushed only on the owner’s word.</li>
+</ol>
+<hr />
+<p>© Computational Classnotes · CC BY-NC-SA 4.0</p>
+
+</section>
+<section class="page" id="context">
+<h1 id="context-context-ccn-ip-and-legal">CONTEXT: CCN IP and Legal</h1>
+<p><em>For carrying this work into another project (another claude.ai project, another session, or another person). Written 29 November 2026, 16:05, by Hikari Noor Hoshino (星野ヌール), at the owner’s request. Read this first; then <code>README.md</code> and <code>register/ccn-legal-register.md</code>.</em></p>
+<h2 id="context-who-and-what">1. Who and what</h2>
+<ol type="1">
+<li><p><strong>The owner:</strong> Computational Classnotes (CCN), an Irish company (Europe/Dublin time). Publishes under “© Computational Classnotes · CC BY-NC-SA 4.0”. Production credits: Principal Investigator Lucval; Oversight Directorate Zil; Editors Dara, Lucia, Zil; Software FreeFormer; Agent Kirari-chan (キラリちゃん). The agent who keeps this register signs as <strong>Hikari Noor Hoshino (星野ヌール)</strong>; commits are authored and committed as <strong>Noor Hoshino <a href="mailto:noor@compclassnotes.com" class="email">noor@compclassnotes.com</a></strong>, with no co-author or session lines.</p></li>
+<li><p><strong>This repository:</strong> GitHub <code>lossofgenerality/ccn-IP-legals</code>: “your repo for all the involved legal issues for all our work with all vendors. You have full right to read and modify push with my permission only” (owner, 29 November 2026, 15:54). <strong>Never push without the owner’s word.</strong></p></li>
+<li><p><strong>What the owner asked for:</strong> a <code>.pdf</code>, a <code>.md</code> and a standalone <code>.html</code> organising the legal agreements and the discussions about them; the site also to cover CCN’s applications and their legal position; and this context file.</p></li>
+<li><p><strong>Shared contexts:</strong> GitHub <code>lossofgenerality/ccn-hoshino-and-colleagues</code> holds CCN’s working rules (<code>common/</code>), one file per project (<code>projects/</code>), and the record of every session (<code>data_agents_conversations.md</code>, and <code>records/&lt;project&gt;/</code>). Its <code>common/rules-and-laws.md</code> summarises CCN’s rule book, which lives in full in the private <code>lossofgenerality/packing-station</code> (<code>Production Notes/RulesAndLaws.md</code>).</p></li>
+</ol>
+<h2 id="context-where-things-stand-29-november-2026-1605">2. Where things stand (29 November 2026, 16:05)</h2>
+<ol start="5" type="1">
+<li><p><strong>Built, not yet pushed:</strong> <code>README.md</code>, <code>register/ccn-legal-register.md</code> and <code>.pdf</code>, <code>discussions/2026-11-29-ccn-vtube.md</code> and <code>.pdf</code>, <code>index.html</code>, <code>tools/build.py</code>, this file.</p></li>
+<li><p><strong>The register’s findings so far:</strong></p>
+<p>6.1. <strong>Anthropic</strong> assigns to the user its rights, if any, in Outputs, subject to compliance with its Terms (no competing products, no model training from Outputs); the strength of CCN’s copyright depends on human authorship (US Copyright Office, 2025; EU originality, “the author’s own intellectual creation”).</p>
+<p>6.2. <strong>Creative Commons advises against CC licences for software</strong>, and CCN’s code carries CC BY-NC-SA 4.0: an open decision for the owner and a solicitor; nothing changed.</p>
+<p>6.3. <strong>GitHub Pages</strong> may not host a site primarily for commercial transactions or commercial SaaS: if any CCN application becomes paid, its hosting must move.</p>
+<p>6.4. <strong>Live2D:</strong> a VTubing app loading users’ models is an “Expandable Application”, needing Live2D’s review and contract before release whatever the publisher’s size; CCN decided (15:45) to improve its own 2D rig now and consider Live2D later.</p>
+<p>6.5. <strong>VRoid:</strong> models exported from VRoid Studio may be streamed, sold and edited; others’ models carry their own conditions; publishing a model at an address is redistribution.</p>
+<p>6.6. <strong>CCN VTube:</strong> nothing of the camera, voice or models leaves the device; diagnostics save numbers only, to the user’s own downloads.</p></li>
+<li><p><strong>Open questions:</strong> register section 9 (licence for code; which account holds the rights; Irish law on computer-generated works; Live2D; tracking data sent by users; merging with the rule book; a commercial future).</p></li>
+</ol>
+<h2 id="context-how-to-continue">3. How to continue</h2>
+<ol start="8" type="1">
+<li><p><strong>To add an agreement or a licence:</strong> a new numbered entry in register section 4, with: what it is, what it allows, what it asks of CCN, where CCN relies on it, and the source link. Summarise and link; never republish vendors’ terms at length.</p></li>
+<li><p><strong>To add an application:</strong> register section 5, with the headings: what it is, licences, personal data, third-party content, hosting. Next to add: CCN TV, Pyon, CDN Healthcare, CCN Chain Lab, CCN Voices, Tutu Cat, and the rest of <code>projects/</code> in the shared contexts.</p></li>
+<li><p><strong>To add a discussion:</strong> a new file <code>discussions/YYYY-MM-DD-&lt;subject&gt;.md</code>, the owner’s words quoted as written, answers summarised, decisions stated; then a line in register section 8.</p></li>
+<li><p><strong>After any change:</strong> <code>python3 tools/build.py</code> (makes <code>index.html</code> and the PDFs), then commit as Noor Hoshino, and push <strong>only when the owner says so</strong>.</p></li>
+<li><p><strong>House style:</strong> formal British English; numbered paragraphs (1., 1.1.); dates as “29 November 2026, 16:05” (Europe/Dublin), checked against the clock; the © line at the end of every page; not legal advice, stated at the top.</p></li>
+<li><p><strong>To bring in next:</strong> the agreements in <code>packing-station</code> (Wolfram, Google, GitHub rules), once the owner grants access to that repository in the new project.</p></li>
+</ol>
+<hr />
+<p>© Computational Classnotes · CC BY-NC-SA 4.0</p>
+
+</section>
+<section class="page" id="about">
+<h1 id="about-ccn-ip-and-legal">CCN IP and Legal</h1>
+<p><em>Computational Classnotes · Opened 29 November 2026, 16:00 · Kept by Hikari Noor Hoshino (星野ヌール) for the owner</em></p>
+<ol type="1">
+<li><p><strong>What this repository is:</strong> the home of every legal matter in CCN’s work with all its vendors: the agreements CCN works under, the licences of what CCN uses and publishes, intellectual property, and each application’s legal position, together with the discussions in which they were raised (owner, 29 November 2026, 15:54). <strong>Not legal advice:</strong> for CCN’s own use and for a solicitor to check.</p></li>
+<li><p><strong>What is in it:</strong></p>
+<p>2.1. <strong><a href="index.html"><code>index.html</code></a>:</strong> the whole register and its discussions as one standalone page, opening in any browser with no internet connection (also published on GitHub Pages, if switched on).</p>
+<p>2.2. <strong><a href="#register"><code>register/ccn-legal-register.md</code></a></strong> and <strong><a href="register/ccn-legal-register.pdf"><code>.pdf</code></a>:</strong> the register: CCN’s own licence, copyright in AI-assisted work, each vendor’s agreement (Anthropic, GitHub, Google, Live2D, pixiv, open-source components, Wolfram), each application’s legal position, personal data, names, the open questions and the sources.</p>
+<p>2.3. <strong><a href="discussions/"><code>discussions/</code></a>:</strong> the discussions, one file per session, each also as PDF; the first is <code>2026-11-29-ccn-vtube.md</code>.</p>
+<p>2.4. <strong><a href="#context"><code>CONTEXT.md</code></a>:</strong> what anyone (or any Claude session in another project) needs to carry this work on.</p>
+<p>2.5. <strong><code>tools/build.py</code>:</strong> makes <code>index.html</code> and the PDFs from the Markdown, so all three always agree. Run <code>python3 tools/build.py</code> after any change (it needs <code>pandoc</code>, and Google Chrome or Chromium for the PDFs).</p></li>
+<li><p><strong>Rules:</strong></p>
+<p>3.1. <strong>Pushed only with the owner’s permission</strong> (owner, 29 November 2026, 15:54).</p>
+<p>3.2. Commits authored and committed as Noor Hoshino <a href="mailto:noor@compclassnotes.com" class="email">noor@compclassnotes.com</a>, with no other author lines.</p>
+<p>3.3. Every page ends with “© Computational Classnotes · CC BY-NC-SA 4.0”.</p>
+<p>3.4. Vendors’ terms are summarised and linked, never republished at length; the vendor’s current published text governs.</p>
+<p>3.5. Every date and time is checked against the clock, in Europe/Dublin time.</p></li>
+<li><p><strong>Related:</strong> CCN’s rule book, <code>Production Notes/RulesAndLaws.md</code> in the private repository <code>lossofgenerality/packing-station</code>, summarised in GitHub ccn-hoshino-and-colleagues <code>common/rules-and-laws.md</code>.</p></li>
+</ol>
+<hr />
+<p>© Computational Classnotes · CC BY-NC-SA 4.0</p>
+
+</section>
+<footer><p>Built from the Markdown in GitHub ccn-IP-legals by <code>tools/build.py</code>.</p><p>© Computational Classnotes · CC BY-NC-SA 4.0</p></footer>
+</main>
+</div>
+</body>
+</html>
