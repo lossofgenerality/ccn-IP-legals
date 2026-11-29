@@ -14,7 +14,7 @@
 
 ## 2. Where things stand (29 November 2026, 16:05)
 
-5. **Built, not yet pushed:** `README.md`, `register/ccn-legal-register.md` and `.pdf`, `discussions/2026-11-29-ccn-vtube.md` and `.pdf`, `index.html`, `tools/build.py`, this file.
+5. **Pushed** at the owner's word (29 November 2026, 16:13): `README.md`, `register/ccn-legal-register.md` and `.pdf`, `discussions/2026-11-29-ccn-vtube.md` and `.pdf`, `index.html`, `tools/build.py`, this file. Further changes are pushed, as ever, only on the owner's word.
 
 6. **The register's findings so far:**
 
