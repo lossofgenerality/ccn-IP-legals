@@ -1,6 +1,6 @@
 # CCN Intellectual Property and Legal Register
 
-*Computational Classnotes · Opened 29 November 2026, 16:00 · Last updated 9 December 2026, 20:00 · By Dara O Shayda and Hikari Noor Hoshino (星野ヌール) · AI System Programming Laboratory*
+*Computational Classnotes · Opened 29 November 2026, 16:00 · Last updated 9 December 2026, 19:45 · By Dara O Shayda and Hikari Noor Hoshino (星野ヌール) · AI System Programming Laboratory*
 
 > **Not legal advice.** This register gathers, in one place, the agreements CCN works under, the licences of what CCN uses and publishes, the legal questions raised in our work, and what was found and decided. Everything here is for CCN's own use and for a solicitor to check; draft wording is not final until a solicitor has read it. Where a vendor's terms are quoted or summarised, the vendor's current published text governs.
 
@@ -29,6 +29,8 @@
    5.5. **Where the notices have changed:** GitHub ccn-hoshino-and-colleagues (its documents and brand files outside `apps/`, 9 December 2026) and this repository. The other repositories and the copies under `apps/` are to be changed at their source, each on its own. The rule in full: GitHub ccn-hoshino-and-colleagues, `common/rules-and-laws.md`, "Cloning and copying".
 
    5.6. A public GitHub repository can always be viewed and forked within GitHub under GitHub's Terms of Service. Models and content that must not be cloned belong in private repositories or outside GitHub.
+
+   5.7. **CCN's own character and design 3D models** are kept in GitHub ccn-3d-models (private), the standard place for them (owner, 9 December 2026, 19:43). It holds only models that CCN created, and its `SOURCES.md` links to the original pages of third-party models without holding their files. Each kind of model has its own repository.
 
 6. **A matter to decide: CC licences and software.** Creative Commons itself advises against applying its licences to software: *"CC urges creators not to apply CC licenses to software"*, recommending instead licences written for software (those of the Free Software Foundation, or those listed as open source by the Open Source Initiative). Most of CCN's repositories are software. Points for the owner and a solicitor:
 

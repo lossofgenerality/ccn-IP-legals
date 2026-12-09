@@ -1,6 +1,6 @@
 # Discussions of 9 December 2026: cloning, distribution and CCN's notices
 
-*Kept for the CCN Intellectual Property and Legal Register (`register/ccn-legal-register.md`). The owner's words are quoted as written; decisions are stated. Times are Europe/Dublin. The work was done in the claude.ai project "CCN Blender Lab". Last updated 9 December 2026, 20:00. Not legal advice.*
+*Kept for the CCN Intellectual Property and Legal Register (`register/ccn-legal-register.md`). The owner's words are quoted as written; decisions are stated. Times are Europe/Dublin. The work was done in the claude.ai project "CCN Blender Lab". Last updated 9 December 2026, 19:45. Not legal advice.*
 
 ## Part 1. No cloning without written permission
 
@@ -30,7 +30,7 @@
 
    6.3. Copies already received under CC BY-NC-SA 4.0 stay under it; a Creative Commons licence cannot be withdrawn from them.
 
-7. **Done** (19:50 to 20:00): the footers of GitHub ccn-hoshino-and-colleagues outside `apps/` (commits `b6e1370`, `a167de6`); this register, section 2, item 5, and its footers. Other repositories follow, each on its own.
+7. **Done** (19:40 to 19:43): the footers of GitHub ccn-hoshino-and-colleagues outside `apps/` (commits `b6e1370`, `a167de6`); this register, section 2, item 5, and its footers. Other repositories follow, each on its own.
 
 ---
 © Computational Classnotes · All rights reserved. No copying or cloning without written permission.
