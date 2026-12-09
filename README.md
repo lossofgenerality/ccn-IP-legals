@@ -22,7 +22,7 @@
 
    3.2. Commits authored and committed as Noor Hoshino <noor@compclassnotes.com>, with no other author lines.
 
-   3.3. Every page ends with "© Computational Classnotes · CC BY-NC-SA 4.0".
+   3.3. Every page ends with "© Computational Classnotes · All rights reserved. No copying or cloning without written permission." (owner, 9 December 2026; before then, "© Computational Classnotes · CC BY-NC-SA 4.0").
 
    3.4. Vendors' terms are summarised and linked, never republished at length; the vendor's current published text governs.
 
@@ -31,4 +31,4 @@
 4. **Related:** CCN's rule book, `Production Notes/RulesAndLaws.md` in the private repository `lossofgenerality/packing-station`, summarised in GitHub ccn-hoshino-and-colleagues `common/rules-and-laws.md`.
 
 ---
-© Computational Classnotes · CC BY-NC-SA 4.0
+© Computational Classnotes · All rights reserved. No copying or cloning without written permission.

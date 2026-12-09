@@ -1,6 +1,6 @@
 # CCN Intellectual Property and Legal Register
 
-*Computational Classnotes · Opened 29 November 2026, 16:00 · By Dara O Shayda and Hikari Noor Hoshino (星野ヌール) · AI System Programming Laboratory*
+*Computational Classnotes · Opened 29 November 2026, 16:00 · Last updated 9 December 2026, 20:00 · By Dara O Shayda and Hikari Noor Hoshino (星野ヌール) · AI System Programming Laboratory*
 
 > **Not legal advice.** This register gathers, in one place, the agreements CCN works under, the licences of what CCN uses and publishes, the legal questions raised in our work, and what was found and decided. Everything here is for CCN's own use and for a solicitor to check; draft wording is not final until a solicitor has read it. Where a vendor's terms are quoted or summarised, the vendor's current published text governs.
 
@@ -16,7 +16,19 @@
 
 ## 2. CCN's own licence
 
-5. **What CCN uses:** every CCN work carries "© Computational Classnotes · CC BY-NC-SA 4.0": Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. Others may share and adapt the work, with credit, not for commercial purposes, and under the same licence.
+5. **What CCN uses (decided by the owner, 9 December 2026, 19:30 to 19:40; discussion: `discussions/2026-12-09-cloning-and-distribution.md`).**
+
+   5.1. **Models and content** (3D models, rigs, textures, poses and animations; renders, pictures, scenes, videos, sound, characters, papers, documents and data) carry "© Computational Classnotes · All rights reserved. No copying or cloning without written permission." No one may clone, copy, download for reuse, mirror, redistribute or adapt them without the written permission of Computational Classnotes: a signed letter or an email from the owner naming the person, the items, the use and the period.
+
+   5.2. **Code** alone may be cloned, under the licence stated in its own repository or file (for example GPL-3.0-or-later for the Blender `bpy` layer of CCN Blender Lab). Cloning the code grants no right in any model or content that it loads, makes or shows.
+
+   5.3. **CCN is not a distributor.** CCN distributes only models and content that it created itself. Work by anyone else is never distributed by CCN, even when it is public and its licence would allow redistribution (for example CC BY 4.0 or CC0); programmers and readers are referred to the original author's own site instead, with the author's name and the licence as the author states it.
+
+   5.4. **Before 9 December 2026** every CCN work carried "© Computational Classnotes · CC BY-NC-SA 4.0" (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). A Creative Commons licence cannot be withdrawn from copies already received under it: such copies stay under CC BY-NC-SA 4.0. The new notice governs everything from 9 December 2026 and every copy taken after a work's notice changed.
+
+   5.5. **Where the notices have changed:** GitHub ccn-hoshino-and-colleagues (its documents and brand files outside `apps/`, 9 December 2026) and this repository. The other repositories and the copies under `apps/` are to be changed at their source, each on its own. The rule in full: GitHub ccn-hoshino-and-colleagues, `common/rules-and-laws.md`, "Cloning and copying".
+
+   5.6. A public GitHub repository can always be viewed and forked within GitHub under GitHub's Terms of Service. Models and content that must not be cloned belong in private repositories or outside GitHub.
 
 6. **A matter to decide: CC licences and software.** Creative Commons itself advises against applying its licences to software: *"CC urges creators not to apply CC licenses to software"*, recommending instead licences written for software (those of the Free Software Foundation, or those listed as open source by the Open Source Initiative). Most of CCN's repositories are software. Points for the owner and a solicitor:
 
@@ -28,7 +40,7 @@
 
    6.4. A common arrangement is two licences: one for software, and CC BY-NC-SA for documents, images, characters and other content.
 
-   6.5. **Nothing has been changed:** every repository keeps its present line until the owner decides.
+   6.5. **Decided in part** (9 December 2026, item 5): content is no longer under CC BY-NC-SA, and code carries the licence of its own repository or file. Which software licence each repository should carry remains open (section 9, item 36).
 
 7. **Third-party material inside CCN works** keeps its own licence. It must be listed (as in GitHub ccn-vtube `NOTICE.md`), with its notices kept.
 
@@ -136,11 +148,13 @@
 
 ## 8. Discussions
 
-35. **29 November 2026, CCN VTube session** (`discussions/2026-11-29-ccn-vtube.md`): part 1, Live2D licensing (15:42–15:45); part 2, copyright in AI-assisted code (15:46); part 3, the VRoid hubs and model licences (02:33, 15:44); part 4, CC licences and software (found while opening this register, 16:00).
+35. **9 December 2026, CCN Blender Lab** (`discussions/2026-12-09-cloning-and-distribution.md`): no cloning of models or content without written permission, only the code (19:30); CCN is not a distributor (19:35); the notices change to "All rights reserved" (19:40).
+
+    35.1. **29 November 2026, CCN VTube session** (`discussions/2026-11-29-ccn-vtube.md`): part 1, Live2D licensing (15:42–15:45); part 2, copyright in AI-assisted code (15:46); part 3, the VRoid hubs and model licences (02:33, 15:44); part 4, CC licences and software (found while opening this register, 16:00).
 
 ## 9. Open questions (for the owner and the solicitor)
 
-36. **Licence for code:** keep CC BY-NC-SA, or adopt a software licence for code (non-commercial source-available, or open source) with CC BY-NC-SA for content (section 2).
+36. **Licence for code:** content is decided (all rights reserved, section 2, item 5, 9 December 2026). Still open: which software licence each repository's code carries where it still says CC BY-NC-SA (non-commercial source-available, or open source).
 
 37. **Which account holds the rights:** are the Anthropic, GitHub and other accounts held by Computational Classnotes, or by a person who must assign to the company (section 3, item 11.4)?
 
@@ -175,4 +189,4 @@
 51. Google, MediaPipe Face Landmarker: https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker
 
 ---
-© Computational Classnotes · CC BY-NC-SA 4.0
+© Computational Classnotes · All rights reserved. No copying or cloning without written permission.

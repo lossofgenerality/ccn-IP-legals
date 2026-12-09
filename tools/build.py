@@ -105,7 +105,7 @@ def build_site():
 <main>
 <p class="notice"><b>Not legal advice.</b> For CCN's own use and for a solicitor to check. Where a vendor's terms are summarised, the vendor's current published text governs.</p>
 {chr(10).join(body)}
-<footer><p>Built from the Markdown in GitHub ccn-IP-legals by <code>tools/build.py</code>.</p><p>© Computational Classnotes · CC BY-NC-SA 4.0</p></footer>
+<footer><p>Built from the Markdown in GitHub ccn-IP-legals by <code>tools/build.py</code>.</p><p>© Computational Classnotes · All rights reserved. No copying or cloning without written permission.</p></footer>
 </main>
 </div>
 </body>

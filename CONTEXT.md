@@ -4,7 +4,7 @@
 
 ## 1. Who and what
 
-1. **The owner:** Computational Classnotes (CCN), an Irish company (Europe/Dublin time). Publishes under "© Computational Classnotes · CC BY-NC-SA 4.0". Production credits: Principal Investigator Lucval; Oversight Directorate Zil; Editors Dara, Lucia, Zil; Software FreeFormer; Agent Kirari-chan (キラリちゃん). The agent who keeps this register signs as **Hikari Noor Hoshino (星野ヌール)**; commits are authored and committed as **Noor Hoshino <noor@compclassnotes.com>**, with no co-author or session lines.
+1. **The owner:** Computational Classnotes (CCN), an Irish company (Europe/Dublin time). Publishes content under "© Computational Classnotes · All rights reserved. No copying or cloning without written permission." (owner, 9 December 2026; before then CC BY-NC-SA 4.0); code carries the licence of its own repository or file. Production credits: Principal Investigator Lucval; Oversight Directorate Zil; Editors Dara, Lucia, Zil; Software FreeFormer; Agent Kirari-chan (キラリちゃん). The agent who keeps this register signs as **Hikari Noor Hoshino (星野ヌール)**; commits are authored and committed as **Noor Hoshino <noor@compclassnotes.com>**, with no co-author or session lines.
 
 2. **This repository:** GitHub `lossofgenerality/ccn-IP-legals`: "your repo for all the involved legal issues for all our work with all vendors. You have full right to read and modify push with my permission only" (owner, 29 November 2026, 15:54). **Never push without the owner's word.**
 
@@ -47,4 +47,4 @@
 13. **To bring in next:** the agreements in `packing-station` (Wolfram, Google, GitHub rules), once the owner grants access to that repository in the new project.
 
 ---
-© Computational Classnotes · CC BY-NC-SA 4.0
+© Computational Classnotes · All rights reserved. No copying or cloning without written permission.
