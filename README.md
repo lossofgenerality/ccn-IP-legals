@@ -16,6 +16,8 @@
 
    2.5. **`tools/build.py`:** makes `index.html` and the PDFs from the Markdown, so all three always agree. Run `python3 tools/build.py` after any change (it needs `pandoc`, and Google Chrome or Chromium for the PDFs).
 
+   2.6. **[`edicts/`](edicts/):** the edicts of the Founder, Officer and Director, one file each, each also as PDF; the first is `2026-12-22-archiving.md`.
+
 3. **Rules:**
 
    3.1. **Pushed only with the owner's permission** (owner, 29 November 2026, 15:54).

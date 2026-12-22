@@ -1,6 +1,6 @@
 # CCN Intellectual Property and Legal Register
 
-*Computational Classnotes · Opened 29 November 2026, 16:00 · Last updated 9 December 2026, 19:45 · By Dara O Shayda and Hikari Noor Hoshino (星野ヌール) · AI System Programming Laboratory*
+*Computational Classnotes · Opened 29 November 2026, 16:00 · Last updated 22 December 2026, 15:57 · By Dara O Shayda and Hikari Noor Hoshino (星野ヌール) · AI System Programming Laboratory*
 
 > **Not legal advice.** This register gathers, in one place, the agreements CCN works under, the licences of what CCN uses and publishes, the legal questions raised in our work, and what was found and decided. Everything here is for CCN's own use and for a solicitor to check; draft wording is not final until a solicitor has read it. Where a vendor's terms are quoted or summarised, the vendor's current published text governs.
 
@@ -189,6 +189,10 @@
 50. pixiv, VRoid Studio Guidelines: https://vroid.com/en/studio/guidelines ; VRM conditions of use: https://developer.vroid.com/en/guidelines/conditions_of_use.html ; VRoid Hub API: https://developer.vroid.com/en/api
 
 51. Google, MediaPipe Face Landmarker: https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker
+
+## 11. Edicts
+
+52. **[EDICT on the archiving of records and accounts](https://github.com/lossofgenerality/ccn-IP-legals/blob/main/edicts/2026-12-22-archiving.md)**, issued by Dara O Shayda, Founder, Officer and Director, 22 December 2026: `edicts/2026-12-22-archiving.md`.
 
 ---
 © Computational Classnotes · All rights reserved. No copying or cloning without written permission.
