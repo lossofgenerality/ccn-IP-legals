@@ -1,3 +1,5 @@
+<img src="yellow-band.svg" width="100%" height="16" alt="">
+
 # <mark>EDICT on the archiving of records and accounts</mark>
 
 *Issued by Dara O Shayda, Founder, Officer and Director of Computational Classnotes, on 22 December 2026. Set down by Hikari Noor Hoshino (星野ヌール), AI System Programming Laboratory, from Dara's own words, with the grammar amended and the meaning unchanged.*
@@ -18,7 +20,7 @@
 
 <mark>Dara O Shayda</mark>
 
-*Last updated 22 December 2026, 15:58 (Dublin time).*
+*Last updated 22 December 2026, 15:59 (Dublin time).*
 
 ---
 © Computational Classnotes · All rights reserved. No copying or cloning without written permission.
